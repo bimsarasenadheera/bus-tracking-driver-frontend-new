@@ -1,0 +1,297 @@
+/* Container for the entire login/signup page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url('../../assets/bus-map.png.png') center/cover no-repeat fixed;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background pseudo-element removed - using full-screen background on container */
+
+/* Background logo styling */
+.background-logo {
+  position: absolute;
+  top: 40px;
+  right: 50px;
+  z-index: 3;
+}
+
+.background-logo img {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+/* Main login/signup box */
+.login-box {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 45px 45px;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.5s ease-in;
+  position: relative;
+  z-index: 2;
+}
+
+.signup-box {
+  max-width: 480px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header section */
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header .text {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e3a5f;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Input groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  outline: none;
+  background: #f9f9f9;
+}
+
+.input-group input:focus {
+  border-color: #2d5a8c;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(45, 90, 140, 0.1);
+}
+
+.input-group input::placeholder {
+  color: #aaa;
+}
+
+/* Select styling */
+.input-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  outline: none;
+  background: #f9f9f9;
+  cursor: pointer;
+  color: #333;
+  font-family: inherit;
+}
+
+.input-group select:focus {
+  border-color: #2d5a8c;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(45, 90, 140, 0.1);
+}
+
+.input-group select option {
+  color: #333;
+  background: white;
+  padding: 8px;
+}
+
+.input-group select option:disabled {
+  color: #999;
+}
+
+/* Driver-specific fields layout */
+.driver-fields-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.driver-fields-row .input-group {
+  width: 100%;
+}
+
+/* Forgot password link */
+.forgot-password {
+  text-align: right;
+  margin-top: -12px;
+}
+
+.forgot-password a {
+  color: #2d5a8c;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-weight: 500;
+}
+
+.forgot-password a:hover {
+  color: #1e3a5f;
+}
+
+/* Login/Signup button */
+.btn-login {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #2d5a8c 0%, #1e3a5f 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(45, 90, 140, 0.4);
+}
+
+.btn-login:active {
+  transform: translateY(0);
+}
+
+/* Signup link */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.signup-link span {
+  color: #2d5a8c;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.signup-link span:hover {
+  color: #1e3a5f;
+}
+
+/* Checkbox styling */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #2d5a8c;
+}
+
+.checkbox-group label {
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Tab styling for auth switching */
+.auth-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #eee;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 12px 20px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #999;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.auth-tabs button.active {
+  color: #2d5a8c;
+  border-bottom-color: #2d5a8c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .background-logo {
+    width: 150px;
+    height: 150px;
+    top: 20px;
+    right: 20px;
+  }
+
+  .background-logo img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .login-box {
+    max-width: 90%;
+    padding: 30px 25px;
+  }
+
+  .driver-fields-row {
+    grid-template-columns: 1fr;
+  }
+
+  .login-container::before {
+    width: 400px;
+    height: 300px;
+  }
+}

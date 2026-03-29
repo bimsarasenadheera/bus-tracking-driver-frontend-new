@@ -1,0 +1,232 @@
+/* Container for the entire login/signup page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to top, #DDE1E4 0%, #D2D3D8 100%);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-container::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 900px;
+  height: 600px;
+  background: url('../../assets/bus-background.png') no-repeat bottom left;
+  background-size: contain;
+  z-index: 0;
+  opacity: 0.9;
+}
+
+/* Background logo styling */
+.background-logo {
+  position: absolute;
+  top: 50px;
+  right: 40px;
+  z-index: 3;
+}
+
+.background-logo img {
+  width: 360px;
+  height: 360px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+/* Main login/signup box */
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 40px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 400px;
+  animation: fadeIn 0.5s ease-in;
+  position: relative;
+  z-index: 2;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.signup-box {
+  max-width: 420px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header section */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header .text {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Form styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Input groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.input-group input {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  outline: none;
+  background: #fafafa;
+}
+
+.input-group input:focus {
+  border-color: #3498db;
+  background: white;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+}
+
+.input-group input::placeholder {
+  color: #aaa;
+}
+
+/* Forgot password link */
+.forgot-password {
+  text-align: right;
+  margin-top: -8px;
+}
+
+.forgot-password a {
+  color: #3498db;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.forgot-password a:hover {
+  color: #2980b9;
+}
+
+/* Login/Signup button */
+.btn-login {
+  padding: 13px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+}
+
+.btn-login:hover {
+  background: #2980b9;
+}
+
+.btn-login:active {
+  transform: scale(0.98);
+}
+
+/* Signup link section */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.signup-link p {
+  color: #7f8c8d;
+  font-size: 13px;
+  margin: 0;
+}
+
+.signup-link span {
+  color: #3498db;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.signup-link span:hover {
+  color: #2980b9;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .login-container::before {
+    width: 600px;
+    height: 400px;
+  }
+
+  .background-logo img {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-container::before {
+    width: 450px;
+    height: 300px;
+  }
+
+  .login-box {
+    padding: 35px 25px;
+  }
+
+  .header .text {
+    font-size: 22px;
+  }
+
+  .background-logo {
+    top: 20px;
+    right: 20px;
+  }
+
+  .background-logo img {
+    width: 240px;
+    height: 240px;
+  }
+}

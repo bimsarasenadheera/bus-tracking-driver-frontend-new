@@ -1,0 +1,57 @@
+.landing-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("../assets/bus-background.png") no-repeat center center/cover;
+
+  padding: 24px;
+}
+
+.landing-card {
+  width: 100%;
+  max-width: 440px;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.landing-card h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.landing-card p {
+  margin: 0 0 20px;
+  color: #0e1013;
+}
+
+.landing-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.landing-actions button {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #161f99;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.landing-actions button:hover {
+  background: #e6ebf0;
+}
+
+@media (max-width: 480px) {
+  .landing-actions {
+    grid-template-columns: 1fr;
+  }
+}

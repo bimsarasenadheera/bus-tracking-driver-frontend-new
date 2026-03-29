@@ -1,0 +1,260 @@
+.route-map-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 16px;
+  padding: 16px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #f2f7ff 0%, #ffffff 65%);
+}
+
+.route-controls {
+  background: #ffffff;
+  border: 1px solid #dbe7ff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(9, 44, 94, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.controls-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.route-title {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #1b2a4a;
+}
+
+.back-button,
+.find-route-button,
+.clear-button,
+.click-mode-button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.back-button {
+  background: #eaf2ff;
+  color: #17407f;
+}
+
+.map-click-section,
+.selected-points,
+.route-info {
+  border: 1px solid #e4ecfb;
+  border-radius: 10px;
+  padding: 10px;
+  background: #fbfdff;
+}
+
+.click-mode-button {
+  width: 100%;
+  background: #edf4ff;
+  color: #153c76;
+}
+
+.click-mode-button.active {
+  background: #0b6ef6;
+  color: #ffffff;
+}
+
+.click-instruction {
+  margin: 8px 0 0;
+  color: #1f3f70;
+}
+
+.location-inputs {
+  display: grid;
+  gap: 10px;
+}
+
+.input-group {
+  display: grid;
+  gap: 6px;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #29436d;
+}
+
+.input-group select {
+  border: 1px solid #ccd9ef;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+.input-group input {
+  border: 1px solid #ccd9ef;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+.find-route-button {
+  flex: 1;
+  background: #0b6ef6;
+  color: #ffffff;
+}
+
+.find-route-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.clear-button {
+  background: #ffe9e9;
+  color: #9c2222;
+}
+
+.track-route-button {
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight:600;
+}
+
+.track-route-button:hover{
+  background: #15803d;
+}
+
+.tracking-button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.info-label {
+  color: #4d617f;
+}
+
+.info-value {
+  font-weight: 700;
+  color: #183a72;
+}
+
+.map-note {
+  font-size: 0.86rem;
+  color: #5f7396;
+}
+
+.route-result-list {
+  max-height: 260px;
+  overflow: auto;
+  display: grid;
+  gap: 10px;
+}
+
+.route-result-card {
+  border: 1px solid #dbe7ff;
+  border-radius: 10px;
+  padding: 10px;
+  background: #ffffff;
+}
+
+.route-result-card.active {
+  border-color: #0b6ef6;
+  box-shadow: 0 0 0 2px rgba(11, 110, 246, 0.12);
+}
+
+.route-result-title {
+  margin: 0;
+  font-weight: 700;
+  color: #1b2a4a;
+}
+
+.route-result-cities {
+  margin: 6px 0 10px;
+  color: #31517e;
+}
+
+.draw-route-button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #edf4ff;
+  color: #153c76;
+  cursor: pointer;
+}
+
+.map-wrapper {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #dbe7ff;
+  box-shadow: 0 8px 20px rgba(9, 44, 94, 0.08);
+  background: #ffffff;
+}
+
+.openstreet-map {
+  width: 100%;
+  min-height: calc(100vh - 34px);
+}
+
+.point-info {
+  display: flex;
+  gap: 8px;
+  font-size: 0.9rem;
+  margin: 3px 0;
+}
+
+.point-label {
+  font-weight: 700;
+  color: #22508f;
+}
+
+.point-value {
+  color: #28405f;
+  word-break: break-word;
+}
+
+@media (max-width: 920px) {
+  .route-map-container {
+    grid-template-columns: 1fr;
+  }
+
+  .openstreet-map {
+    min-height: 420px;
+  }
+
+  .controls-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .track-route-button,
+  .find-route-button,
+  .clear-button {
+    width: 100%;
+  }
+}

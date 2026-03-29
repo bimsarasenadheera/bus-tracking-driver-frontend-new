@@ -1,0 +1,272 @@
+/* Home Page Styling - Matching Login/Signup Design */
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(to top, #DDE1E4 0%, #D2D3D8 100%);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background bus image - same as login */
+.home-container::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 900px;
+  height: 600px;
+  background: url('../../assets/bus-background.png') no-repeat bottom left;
+  background-size: contain;
+  z-index: 0;
+  opacity: 0.9;
+}
+
+/* Header/Navigation Bar */
+.home-header {
+  background: rgba(255, 255, 255, 0.155);
+  backdrop-filter: blur(10px);
+  padding: 3px 40px;
+  box-shadow: 0 2px 10px rgba(255, 253, 253, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.home-header h1 {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.header-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.header-logo {
+  width: 400px;
+  height: 400px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.header-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.user-info {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-logout {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-logout:hover {
+  background: #2980b9;
+}
+
+.btn-logout:active {
+  transform: scale(0.98);
+}
+
+/* Main Content */
+.home-main,
+.home-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 50px 70px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  max-width: 900px;
+  animation: fadeIn 0.5s ease-in;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-section h2 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.welcome-section p {
+  font-size: 15px;
+  color: #ffffff;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Feature Cards - 2x2 Grid */
+.features-grid,
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 30px;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #2c3e50;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.feature-card p {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.action-buttons {
+  position: fixed;
+  bottom: 120px;
+  right: 180px;
+  z-index: 20;
+}
+
+
+.btn-track:hover {
+  background: #2980b9;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+}
+
+.btn-track:active {
+  transform: translateY(-1px);
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-container::before {
+    width: 600px;
+    height: 400px;
+  }
+
+  .background-logo img {
+    width: 250px;
+    height: 250px;
+  }
+
+  .home-header {
+    padding: 15px 20px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .home-main {
+    padding: 20px;
+  }
+
+  .welcome-section {
+    padding: 40px 30px;
+  }
+
+  .welcome-section h2 {
+    font-size: 26px;
+  }
+
+  .features-grid,
+  .feature-cards {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    padding: 20px 0;
+  }
+
+  .action-buttons {
+    left: 50px;
+    bottom: 20px;
+  }
+
+}
